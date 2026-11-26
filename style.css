@@ -129,12 +129,12 @@ footer {
 
 /*product highlights*/
 .product-highlight-outer {
-  flex: 0 1 348px;
+  flex: 1;
   height: 680px;
   padding: 12px;
-
+  
   border: 2px solid var(--metallic_Accent);
-
+  
   display: flex;
   align-items: center;
   justify-content: center;
