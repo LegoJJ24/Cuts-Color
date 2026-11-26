@@ -123,7 +123,7 @@ footer {
 /* Hero Right Collum Section */
 .hero-right-column {
   flex: 7;
-  height: 960;
+  height: 960px;
   border: 2px solid var(--metallic_Accent);
 }
 
