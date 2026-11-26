@@ -127,6 +127,15 @@ footer {
   border: 2px solid var(--metallic_Accent);
 }
 
+/* Product Highlights Row */
+.product-highlight-row {
+  display: flex;
+  gap: 25px;
+  margin-top: 40px;
+  padding-top: 40px;
+  border-top: 2px solid var(--mettalic_Accent);
+}
+
 /*product highlights*/
 .product-highlight-outer {
   flex: 1;
