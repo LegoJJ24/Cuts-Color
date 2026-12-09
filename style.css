@@ -26,9 +26,26 @@
 
 
 .main-container {
-  max-width: 1920px;
-  margin: 0 auto;
-  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cart-btn {
+  min-width: 106px;
+  height: 52px;
+  padding: 0 20px;
+  background-color: var(--primary_accent);
+  color: var(--deep_neutral);
+  border: 2px solid var(--metallic_accent);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.cart-btn:hover {
+  filter: brightness(1.0);
 }
 
 .hero-row {
