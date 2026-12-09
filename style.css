@@ -27,6 +27,8 @@
   max-width: 1920px;
   margin: 0 auto;
   padding: 0 40px;
+}
+ 
 
 header .main-container {
   display: flex;
