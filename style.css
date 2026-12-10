@@ -223,6 +223,53 @@ footer {
   background-position: center;
 }
 
+.feature-sets {
+  margin: 40px 0 60px;
+  padding-top: 40px;
+  border-top: 2px solid var(--metallic_accent);
+}
+
+.section-heading {
+  font-size: 2rem;
+  color: var(--deep_neutral);
+  margin-bottom: 24px;
+}
+
+.product-hightlight-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25pxl
+}
+
+.product-highlight-outer {
+  padding: 12px;
+  border: 2px solid var(--metallic_accent);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-highlight-inner {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border: 2px solid var(metallic_accent);
+  background-color: #f5f5f5;
+  background-size: cover;
+  background-position: cover;
+}
+
+.product-info {
+  color: var(--deep_neutral);
+  font-size: 1.25rem;
+}
+
+.view-all-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 36px;
+}
+  
+
 
 
 
