@@ -209,9 +209,23 @@ footer {
   justify-content: center;
   margin-top: 36px;
 }
-  
 
+.nheader-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
 
+.nav-link {
+  color: var(--background);
+  text-decoration: none;
+  font-size: 1.25rem;
+  white-space: nowrap;
+}
+
+.nav-link-hover {
+  color: var(--primary_accent);
+}
 
 
 
