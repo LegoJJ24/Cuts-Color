@@ -37,24 +37,7 @@ header .main-container {
 }
 
 .cart-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-contet: center;
-  text-decoration: none;
-  min-width: 106px;
-  height: 52px;
-  padding: 0 20px;
-  background-color: var(--primary_accent);
-  color: var(--deep_neutral);
-  border: 2px solid var(--metallic_accent);
-  border-radius: 6px;
-  font-family: inherit;
-  font-size: 1.25rem;
-  cursor: pointer;
-}
-
-.cart-btn:hover {
-  filter: brightness(1.08);
+ background-color: var(--primary_accent)
 }
 
 .hero-row {
@@ -217,7 +200,25 @@ footer {
 .header-nav {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 24px;
+}
+
+.header-btn {
+  min-width: 106px;
+  height: 52px;
+  padding: 0 20px;
+  background-color: var(--background);
+  color: var(--deep_neutral);
+  border: 2px solid var(--metallic_accent);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1.25rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.header-btn:hover {
+  filter: brightness(1.00);
 }
 
 .nav-link {
