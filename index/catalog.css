@@ -29,7 +29,6 @@
   padding: 0 40px;
 }
  
-
 header .main-container {
   display: flex;
   align-items: center;
@@ -126,18 +125,6 @@ footer {
 
 .new-releases-btn:hover {
   filter: brightness(1.08);
-}
-
-.feature-sets {
-  margin: 40px 0 60px;
-  padding-top: 40px;
-  border-top: 2px solid var(--metallic_accent);
-}
-
-.section-heading {
-  font-size: 2rem;
-  color: var(--deep_neutral);
-  margin-bottom: 24px;
 }
 
 .product-highlight-row {
