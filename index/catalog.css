@@ -200,7 +200,7 @@ footer {
   color: var(--primary_accent);
 }
 
-logo-link {
+.logo-link {
   display: flex;
   align-items: center;
   text-decoration: none;
@@ -208,7 +208,7 @@ logo-link {
   transtion: opacity 0.2s ease;
 }
 
-logo-link:hover {
+.logo-link:hover {
   opacity:0.8;
 }
 
