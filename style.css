@@ -36,10 +36,6 @@ header .main-container {
   justify-content: space-between;
 }
 
-.cart-btn {
- background-color: var(--primary_accent)
-}
-
 .hero-row {
   display: flex;
   margin-top: 40px;
@@ -219,6 +215,10 @@ footer {
 
 .header-btn:hover {
   filter: brightness(1.00);
+}
+
+.cart-btn {
+ background-color: var(--primary_accent)
 }
 
 .nav-link {
