@@ -36,25 +36,6 @@ header .main-container {
   justify-content: space-between;
 }
 
-.hero-row {
-  display: flex;
-  margin-top: 40px;
-  min-height: 480px;
-  border: 2px solid var(--metallic_accent);
-}
-
-.hero-text-box {
-  flex: 1;
-  padding: 40px;
-  border-right: 2px solid var(--metallic_accent);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 20px;
-  text-align: center;
-}
-
 html {
   height: 100%;
 }
