@@ -205,7 +205,7 @@ footer {
   align-items: center;
   text-decoration: none;
   color: inherit;
-  transtion: opacity 0.2s ease;
+  transition: opacity 0.2s ease;
 }
 
 .logo-link:hover {
